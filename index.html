@@ -1,39 +1,36 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trang cá nhân của Hải Phong</title>
-  <style>
-    body {
-      font-family: Arial;
-      background-color: #f9f9f9;
-      color: #333;
-      text-align: center;
-      margin: 50px;
-    }
-    h1 {
-      color: #0078ff;
-    }
-    img {
-      width: 200px;
-      border-radius: 50%;
-    }
-    .card {
-      background: white;
-      padding: 20px;
-      border-radius: 15px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      display: inline-block;
-    }
-  </style>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="StudyLock - ứng dụng học tập trên NEON DASH.">
+<title>StudyLock | NEON DASH</title>
+<style>
+:root{--bg:#080d19;--panel:#111b30;--line:#263958;--cyan:#35e5f2;--muted:#a8b5ca;--purple:#8662ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#17385b 0%,var(--bg) 58%);color:#f5f8ff;font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh}
+header{height:76px;padding:0 max(6%,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#080d19d9;position:sticky;top:0;backdrop-filter:blur(14px);z-index:2}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px;color:var(--cyan)}nav{display:flex;gap:25px}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--cyan)}
+main{width:min(1050px,90%);margin:auto}.hero{text-align:center;padding:85px 0 55px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(42px,8vw,76px);margin:14px 0;background:linear-gradient(90deg,#fff,var(--cyan));color:transparent;background-clip:text}.hero p{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.8;font-size:17px}
+.panel{background:linear-gradient(145deg,#15233c,#10182b);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,45px);box-shadow:0 25px 80px #0006}.apphead{display:flex;align-items:center;gap:20px}.appicon{width:76px;height:76px;border-radius:20px;background:linear-gradient(135deg,#19c9e9,#765cff);display:grid;place-items:center;font-size:35px;box-shadow:0 0 35px #35e5f244}.apphead h2{margin:0 0 8px;font-size:28px}.muted{color:var(--muted)}.tag{display:inline-block;border:1px solid #35e5f255;color:var(--cyan);border-radius:99px;padding:6px 11px;font-size:12px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:11px;text-decoration:none;font-weight:800;border:1px solid transparent;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.primary{background:var(--cyan);color:#06121c}.secondary{background:#ffffff0b;border-color:#ffffff25;color:white}.notice{margin-top:22px;padding:15px 17px;border-radius:12px;background:#0b1426;border:1px solid #ffffff14;color:var(--muted);font-size:14px;line-height:1.7}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 70px}.feature{padding:20px;background:#101a2d;border:1px solid #243653;border-radius:16px}.feature b{display:block;margin:10px 0}.feature p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}.section-title{font-size:24px;margin:0 0 18px}.creator{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;background:linear-gradient(135deg,#15233c,#11182b);border:1px solid var(--line);border-radius:22px;padding:28px;margin:42px 0 60px}.avatar{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;font-size:46px;background:linear-gradient(135deg,#35e5f2,#8662ff);box-shadow:0 0 32px #35e5f244}.creator h2{margin:10px 0}.creator p{color:var(--muted);line-height:1.8;margin:0}.creator .tag{margin-bottom:4px}footer{text-align:center;border-top:1px solid #ffffff12;padding:28px;color:#8391a8;font-size:13px}
+@media(max-width:650px){.creator{grid-template-columns:1fr;text-align:center}.avatar{margin:auto}header{padding:0 5%;height:auto;min-height:68px}nav{gap:12px}nav a{font-size:12px}.hero{padding:60px 0 38px}.apphead{align-items:flex-start}.appicon{width:58px;height:58px;font-size:27px;border-radius:15px}.apphead h2{font-size:23px}.features{grid-template-columns:1fr}.btn{width:100%}}
+</style></head>
 <body>
-  <div class="card">
-    <img src="https://via.placeholder.com/200" alt="Ảnh của tôi">
-    <h1>Xin chào! Mình là Hải Phong 👋</h1>
-    <p>Mình yêu thích lập trình, đặc biệt là Python và HTML.</p>
-    <p>Liên hệ: <a href="mailto:haiphong@gmail.com">haiphong@gmail.com</a></p>
-  </div>
-</body>
-</html>
+<header><div class="logo">NEON DASH</div><nav><a href="#home">Trang chủ</a><a href="#studylock">StudyLock</a><a href="#guide">Hướng dẫn</a><a href="#creator">Người phát triển</a></nav></header>
+<main id="home">
+<section class="hero"><div class="eyebrow">LEARNING • FOCUS • PRODUCTIVITY</div><h1>STUDYLOCK</h1><p>Không gian giới thiệu và tải ứng dụng học tập StudyLock. Tải phiên bản Windows về máy để bắt đầu sử dụng.</p></section>
+<section class="panel" id="studylock"><div class="apphead"><div class="appicon">🎓</div><div><span class="tag">WINDOWS APP</span><h2>StudyLock</h2><div class="muted">Ứng dụng học tập của bạn</div></div></div>
+<div class="actions"><a class="btn primary" href="downloads/StudyLock.exe" download>⬇ Tải StudyLock (.exe)</a><a class="btn secondary" href="#guide">Cách cài đặt</a></div>
+<div class="notice"><strong>Lưu ý:</strong> Đây là ứng dụng Windows dạng .exe, không chạy trực tiếp bên trong trình duyệt. Hãy tải file về máy và chỉ mở nếu bạn tin tưởng nguồn phát hành. Trình duyệt hoặc Windows có thể hiển thị cảnh báo với tệp thực thi mới.</div></section>
+<section id="guide" style="padding:42px 0 0"><h2 class="section-title">Bắt đầu sử dụng</h2><div class="features"><article class="feature"><div>📥</div><b>1. Tải ứng dụng</b><p>Nhấn nút “Tải StudyLock” ở phía trên để tải file cài/chạy về máy.</p></article><article class="feature"><div>🖥️</div><b>2. Mở trên Windows</b><p>Mở thư mục tải xuống, giải nén nếu cần rồi chạy StudyLock.exe.</p></article><article class="feature"><div>🌐</div><b>3. Truy cập website</b><p>Đưa toàn bộ thư mục website lên máy chủ tĩnh để chia sẻ trang này qua Internet.</p></article></div></section>
+<section id="creator" class="creator">
+<div class="avatar" aria-hidden="true">👨‍💻</div>
+<div>
+<span class="tag">THE CREATOR</span>
+<h2>Người phát triển StudyLock</h2>
+<p><strong style="color:#f5f8ff">Nguyễn Lê Hải Phong</strong> là người khởi tạo và phát triển StudyLock. Phong hiện là học sinh trung học cơ sở tại Quảng Ninh, yêu thích công nghệ, lập trình và sáng tạo những sản phẩm hữu ích.</p>
+<p style="margin-top:10px">StudyLock được thực hiện với mong muốn góp phần tạo nên một môi trường học tập tập trung, thuận tiện và dễ tiếp cận. Thông qua dự án này, Phong mong muốn không ngừng học hỏi, rèn luyện tư duy sáng tạo và biến những ý tưởng thành sản phẩm thực tế.</p>
+<p style="margin-top:10px">Cảm ơn bạn đã ghé thăm NEON DASH và trải nghiệm StudyLock!</p>
+</div>
+</section>
+</main><footer>© 2026 NEON DASH · StudyLock</footer>
+</body></html>
